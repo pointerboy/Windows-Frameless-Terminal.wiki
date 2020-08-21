@@ -1,6 +1,6 @@
 Welcome to the Windows-Frameless-Terminal wiki!
 
-Windows Frameless Terminal will be refereed as 'WFT' throughout this page. WFT reads the configuration file within its start directory. Name of the config file is `config.json`
+Windows Frameless Terminal will be refereed as 'WFT' throughout this page. WFT reads the configuration file within its start directory. Name of the config file is `config.json` and it is stored at the same directory level as the application executable.
 
 
 ***
